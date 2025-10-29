@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Upload</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f7f8fa;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #444;
+    }
+
+    input[type="text"], input[type="file"], textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 16px;
+      font-size: 15px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      background-color: #0078d7;
+      color: #fff;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #005fa3;
+    }
+
+    .placeholder {
+      margin-top: 20px;
+      margin-bottom: 20px;
+      background: #f1f3f6;
+      padding: 15px;
+      border-radius: 8px;
+      color: #555;
+    }
+
+    .placeholder h3 {
+      margin-top: 0;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Upload Your Resume</h1>
+
+    <div class="placeholder">
+      <h3>Job Title: Ayush's cutest babudi</h3>
+      <p>
+        Description: We are looking for a cute clumsy and small kiklu who has the attitude of a tiger and looks like Alia Bhatt from bollywood. Girls with the name Khushi Mankad are more ideal candidates! Job will be given to the one with the tiniest hands.
+      </p>
+    </div>
+
+    <form>
+      <label for="fname">First Name</label>
+      <input type="text" id="fname" name="fname" placeholder="Enter your first name" required>
+
+      <label for="lname">Last Name</label>
+      <input type="text" id="lname" name="lname" placeholder="Enter your last name" required>
+
+      <label for="resume">Upload Resume</label>
+      <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+
+      <button type="submit" onclick="gandi()">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    function gandi(){
+      alert("Be dobi fake website chhe. Fari phishing attack ni victim bani gayi ne tu 🤦‍♂️")
+    }
+  </script>
+</body>
+</html>
